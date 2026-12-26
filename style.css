@@ -195,11 +195,11 @@
 .rp-tensai .rp-texte::first-letter {
     float: left;
     font-family: 'Cinzel', Georgia, serif;
-    font-size: 1.9em;
+    font-size: 1.45em;
     font-weight: 700;
-    line-height: 0.9;
-    padding: 4px 8px;
-    margin: 3px 10px 0 0;
+    line-height: 1;
+    padding: 2px 6px;
+    margin: 2px 8px 0 0;
     background: rgba(143, 110, 73, 0.12);
     border: 1px solid rgba(143, 110, 73, 0.5);
     color: #cca272;
