@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,600;1,500&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ==========================================================================
+   BASE COMMUNE AUX 3 FICHES
+   ========================================================================== */
+.rp-cadre {
+    box-sizing: border-box;
+    max-width: 780px;
+    margin: 14px auto;
+    position: relative;
+    text-align: justify;
+    overflow-wrap: break-word;
+    line-height: 1.72;
+}
+.rp-cadre *,
+.rp-cadre *::before,
+.rp-cadre *::after {
+    box-sizing: border-box;
+}
+/* Evite les espaces vides ajoutes par Forumactif entre les balises principales */
+.rp-cadre > br {
+    display: none;
+}
+.rp-cadre.sans-img .rp-img {
+    display: none;
+}
+
+/* ==========================================================================
+   1. LOUISE AUBEPINE — Le vitrail lumineux (+ bascule demoniaque)
+   ========================================================================== */
+.rp-louise {
+    --rp-img: url("https://TON-PSEUDO.github.io/cendres-css/images/louise.jpg");
+    background:
+        radial-gradient(ellipse at top center, rgba(142, 202, 230, 0.13) 0%, transparent 55%),
+        #121622;
+    border: 1px solid rgba(224, 198, 130, 0.45);
+    box-shadow:
+        inset 0 0 0 4px #121622,
+        inset 0 0 0 5px rgba(224, 198, 130, 0.22),
+        0 10px 28px rgba(0, 0, 0, 0.45);
+    border-radius: 6px;
+    padding: 34px 36px 32px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 15.5px;
+    color: #d6dce8;
+}
+.rp-louise .rp-img {
+    width: 125px;
+    height: 165px;
+    margin: 0 auto 22px;
+    border-radius: 65px 65px 6px 6px;
+    background-image: var(--rp-img);
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(224, 198, 130, 0.65);
+    box-shadow:
+        0 0 0 4px rgba(18, 22, 34, 0.9),
+        0 0 0 5px rgba(224, 198, 130, 0.25),
+        0 0 22px rgba(142, 202, 230, 0.22);
+}
+.rp-louise .rp-texte::first-letter {
+    float: left;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 3.1em;
+    line-height: 0.85;
+    padding: 4px 10px 0 0;
+    color: #e8cf8a;
+    text-shadow: 0 0 12px rgba(232, 207, 138, 0.35);
+}
+
+/* Mode demon pour tout un post : class="rp-cadre rp-louise demon" */
+.rp-louise.demon {
+    --rp-img: url("https://TON-PSEUDO.github.io/cendres-css/images/louise-demon.jpg");
+    background:
+        radial-gradient(ellipse at top center, rgba(155, 22, 35, 0.22) 0%, transparent 60%),
+        #110c10;
+    border-color: rgba(158, 28, 38, 0.65);
+    box-shadow:
+        inset 0 0 0 4px #110c10,
+        inset 0 0 0 5px rgba(158, 28, 38, 0.28),
+        inset 0 0 45px rgba(0, 0, 0, 0.8),
+        0 12px 32px rgba(0, 0, 0, 0.65);
+    color: #d6c8cc;
+}
+.rp-louise.demon .rp-img {
+    border-color: rgba(180, 35, 48, 0.8);
+    box-shadow:
+        0 0 0 4px #110c10,
+        0 0 0 5px rgba(180, 35, 48, 0.35),
+        0 0 26px rgba(155, 22, 35, 0.45);
+}
+.rp-louise.demon .rp-texte::first-letter {
+    color: #c93842;
+    text-shadow: 0 0 14px rgba(180, 35, 48, 0.55);
+}
+.rp-louise.demon .d-louise {
+    color: #e35b66;
+    text-shadow: 0 0 10px rgba(180, 28, 42, 0.5);
+}
+
+/* Bascule demoniaque au milieu d'un post normal : <div class="abysse">...</div> */
+.abysse {
+    margin: 18px -10px;
+    padding: 18px 22px;
+    background: linear-gradient(180deg, rgba(110, 14, 24, 0.2) 0%, rgba(12, 8, 12, 0.82) 100%);
+    border-left: 3px solid #961b26;
+    border-right: 1px solid rgba(150, 27, 38, 0.35);
+    box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.65);
+    color: #d8c7cb;
+}
+
+/* ==========================================================================
+   2. RACHELLE VIRSCE — Le fil ecarlate (asymétrique & incisif)
+   ========================================================================== */
+.rp-rachelle {
+    --rp-img: url("https://TON-PSEUDO.github.io/cendres-css/images/rachelle.jpg");
+    background: #17161c;
+    border-left: 4px solid #9e1b24;
+    border-top: 1px solid rgba(158, 27, 36, 0.35);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 28px 32px;
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 16.5px;
+    color: #cbc6d2;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.rp-rachelle::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.rp-rachelle .rp-img {
+    float: right;
+    width: 135px;
+    height: 215px;
+    margin: 4px 0 14px 24px;
+    background-image: var(--rp-img);
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(158, 27, 36, 0.65);
+    box-shadow: 4px 4px 0 rgba(158, 27, 36, 0.22);
+}
+.rp-rachelle .rp-texte::first-letter {
+    float: left;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 3em;
+    line-height: 0.85;
+    padding: 2px 10px 0 0;
+    color: #cf3642;
+}
+
+/* Aparte cynique de Rachelle : <div class="aparte">...</div> */
+.aparte {
+    margin: 14px 0 14px 12%;
+    padding: 8px 16px;
+    border-left: 2px dashed rgba(196, 56, 68, 0.65);
+    background: rgba(158, 27, 36, 0.06);
+    color: #a89fb0;
+    font-style: italic;
+    font-size: 0.94em;
+}
+
+/* ==========================================================================
+   3. TENSAI — Le fer et la braise (autorite posee)
+   ========================================================================== */
+.rp-tensai {
+    --rp-img: url("https://TON-PSEUDO.github.io/cendres-css/images/tensai.jpg");
+    background: #141317;
+    border-top: 3px solid #8f6e49;
+    border-bottom: 3px solid #8f6e49;
+    border-left: 1px solid rgba(169, 157, 184, 0.16);
+    border-right: 1px solid rgba(169, 157, 184, 0.16);
+    box-shadow:
+        inset 0 1px 0 rgba(169, 157, 184, 0.35),
+        inset 0 -1px 0 rgba(169, 157, 184, 0.35),
+        0 10px 26px rgba(0, 0, 0, 0.5);
+    padding: 0;
+    font-family: 'Spectral', Georgia, serif;
+    font-size: 16px;
+    color: #ccc7cf;
+}
+.rp-tensai .rp-img {
+    width: 100%;
+    height: 130px;
+    background-image: var(--rp-img);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid rgba(143, 110, 73, 0.65);
+    box-shadow: inset 0 -24px 28px rgba(20, 19, 23, 0.85);
+}
+.rp-tensai .rp-texte {
+    padding: 28px 34px 30px;
+}
+.rp-tensai .rp-texte::first-letter {
+    float: left;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 0.9;
+    padding: 6px 11px;
+    margin: 4px 13px 2px 0;
+    background: rgba(143, 110, 73, 0.12);
+    border: 1px solid rgba(143, 110, 73, 0.5);
+    color: #cca272;
+}
+
+/* ==========================================================================
+   DIALOGUES, PENSEES & EFFETS
+   ========================================================================== */
+.d-louise    { color: #ccffff; font-weight: 600; }
+.d-demon     { color: #e04f5b; font-weight: 700; text-shadow: 0 0 9px rgba(180, 24, 38, 0.55); letter-spacing: 0.02em; }
+.p-louise    { color: #a9bed9; font-style: italic; }
+
+.d-espoir    { color: #fffaf0; font-weight: 600; }
+.d-renaaya   { color: #4A9958; font-weight: 600; }
+.d-timotheus { color: #EAEAEA; font-weight: 600; }
+.d-dactyle   { color: #0033ff; font-weight: 600; }
+
+.d-june      { color: #2e8b57; font-weight: 600; }
+.d-dragon    { color: #22427c; font-weight: 600; }
+.d-rachelle  { color: #9e0200; font-weight: 600; }
+.p-rachelle  { color: #9c92a6; font-style: italic; }
+
+.d-tensai    { color: #993333; font-weight: 600; }
+.p-tensai    { color: #a39ca8; font-style: italic; }
+.grondement  { color: #993333; font-weight: 700; letter-spacing: 0.04em; font-variant: small-caps; font-size: 1.05em; }
+
+/* ==========================================================================
+   ADAPTATION MOBILE (Telephone / fenetre etroite)
+   ========================================================================== */
+@media (max-width: 600px) {
+    .rp-louise,
+    .rp-rachelle {
+        padding: 22px 18px;
+    }
+    .rp-tensai .rp-texte {
+        padding: 20px 18px;
+    }
+    .rp-rachelle .rp-img {
+        float: none;
+        width: 100%;
+        height: 150px;
+        margin: 0 0 16px 0;
+    }
+    .aparte {
+        margin-left: 0;
+    }
+}
