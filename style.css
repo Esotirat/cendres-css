@@ -29,7 +29,7 @@
    1. LOUISE AUBEPINE — Le vitrail lumineux (+ bascule demoniaque)
    ========================================================================== */
 .rp-louise {
-    --rp-img: url("https://TON-PSEUDO.github.io/cendres-css/images/louise.jpg");
+    --rp-img: url("https://Esotirat.github.io/cendres-css/images/louise.webp");
     background:
         radial-gradient(ellipse at top center, rgba(142, 202, 230, 0.13) 0%, transparent 55%),
         #121622;
